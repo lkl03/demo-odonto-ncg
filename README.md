@@ -1,2 +1,7 @@
-# demo-odonto-ncg
-Demo web para Odonto NCG — diseñada por eterlab.
+# Odonto NCG
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
